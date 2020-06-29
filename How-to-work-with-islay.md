@@ -1,6 +1,6 @@
 ## Tutorial
 ### Your first islay
-islay is configured via CMake. 
+
 
 ### Results for experiments
 Result directory for each experiment is automatically generated under `result/` directory (by default) identified by execution date.
