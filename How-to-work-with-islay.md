@@ -1,7 +1,7 @@
 ### Directory structure
 It might be helpful to know the directory structure of islay.
 ```
-islay/
+islay
 ├── 3rdparty - 3rdparty libraries that islay depends
 ├── cmake – FindXYZ.cmake 
 ├── config – Config list
