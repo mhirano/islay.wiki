@@ -6,10 +6,12 @@ Build OpenCV by yourself or via Homebrew.
     - SDL2 for OpenGL library
     - GLFW for OpenGL library
     - GLM for math library for graphics
+    - GLEW for OpenGL library
 ```Shell
 $ brew install sdl2
 $ brew install glfw
 $ brew install glm
+$ brew install glew
 ```
 ### 2. Build
 ```Shell
