@@ -17,11 +17,11 @@ sudo apt install -y libglew-dev
 
 ### 2. Build
 ```Shell
-$ git clone https://github.com/mhirano/islay.git --recursive    
-$ mkdir build
-$ cd build
-$ cmake -DOpenCV_DIR=/path_to_your_opencv/
-$ make
+git clone https://github.com/mhirano/islay.git --recursive    
+mkdir build
+cd build
+cmake -DOpenCV_DIR=/path_to_your_opencv/
+make
 ```
 
 Now you are ready to drink;)
