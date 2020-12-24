@@ -1,10 +1,11 @@
 ### 1. Install dependencies
-- OpenCV for image processing
-- Dependencies for Dear ImGui  
-    - SDL2 for OpenGL library
-    - GLFW for OpenGL library
-    - GLM for math library for graphics
-    - GLEW for OpenGL library
+- `OpenCV` for image processing
+- `Boost` for file system
+- Dependencies for Dear ImGui
+    - `SDL2` for OpenGL library
+    - `GLFW` for OpenGL library
+    - `GLM` for math library for graphics
+    - `GLEW` for OpenGL library
 ```Shell
 sudo apt update # Be sure to update repository
 sudo apt install -y libsdl2-dev
