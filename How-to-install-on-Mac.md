@@ -1,5 +1,5 @@
 ### 1. Install dependencies
-*Homebrew* is a package manager for Mac. Visit `https://brew.sh/index_ja` to install Homebrew.
+*Homebrew* is a package manager for Mac. Visit [https://brew.sh/index_ja](https://brew.sh/index_ja) to install Homebrew.
 - `OpenCV` for image processing  
 Build OpenCV by yourself or via Homebrew.
 - `Boost` for file system
