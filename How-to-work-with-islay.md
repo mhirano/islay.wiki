@@ -17,7 +17,7 @@ All the results should be saved on the result directory.
 ### Resource for experiments
 All the resources for experiments are contained under `res` by default. In the case that you want to use external drive for BLOB, you can modify the location of the resource directory by CMake.
 ```CMake
-cmake -DOpenCV_DIR=-DOpenCV_DIR=/Users/mhirano/opencv-4.3.0/build -DRESOURCE_DIRECTORY=/path_to_the_resource_directory ..
+cmake -DOpenCV_DIR=/Users/mhirano/opencv-4.3.0/build -DRESOURCE_DIRECTORY=/path_to_the_resource_directory ..
 ```
 
 ## Directory structure
