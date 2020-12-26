@@ -1,6 +1,11 @@
 ## Tutorial
 ### Your first islay
 
+### Features
+#### Window capture & video recording
+In the command widget, you can take screenshot by pressing `Capture`. You can also capture movie by pressing `Start` and `Stop`.
+#### Graph plot
+islay is empowered by [ImPlot](https://github.com/epezent/implot).
 
 ### Results for experiments
 Result directory for each experiment is automatically generated under `result/` directory (by default) identified by execution date.
