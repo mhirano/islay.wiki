@@ -2,6 +2,9 @@
 *Homebrew* is a package manager for Mac. Visit [https://brew.sh/index_ja](https://brew.sh/index_ja) to install Homebrew.
 - `OpenCV` for image processing  
 Build OpenCV by yourself or via Homebrew.
+```Shell
+brew install opencv
+```
 - `Boost` for file system
 ```Shell
 brew install boost
