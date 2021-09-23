@@ -23,6 +23,6 @@ cd build
 cmake -DOpenCV_DIR=/path_to_your_opencv/
 make
 ```
-Note islay is hosted on GitHub as a public template reposity.
+(Note islay is hosted on GitHub as a public template reposity. You can generate a repo using this template instead of `git clone`)
 
 Now you are ready to drink;)
