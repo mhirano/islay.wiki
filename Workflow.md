@@ -8,8 +8,9 @@ islay is empowered by a super powerful yet simple logging library [spdlog](https
 #### Image & video capture
 You can take screenshot by pressing `Capture`. You can also capture movie by pressing `Start` and `Stop`. Captured media is saved at the result directory.
 #### Graph plot
-islay is empowered by [ImPlot](https://github.com/epezent/implot).
-
+islay is empowered by [ImPlot](https://github.com/epezent/implot). Learn how to use on `src/Application.cpp`.
+#### Image render switch
+OpenCV's image rendering can be either within the window (islay) or as a OpenCV window.
 ***
 ### Results for experiments
 Result directory for each experiment is automatically generated under `result/` directory (by default) identified by execution date.
