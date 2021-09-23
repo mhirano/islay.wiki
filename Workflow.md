@@ -1,12 +1,16 @@
 ## Tutorial
 ### Your first islay
 
+***
 ### Features
-#### Window capture & video recording
-In the command widget, you can take screenshot by pressing `Capture`. You can also capture movie by pressing `Start` and `Stop`.
+#### Logging
+islay is empowered by a super powerful yet simple logging library [spdlog](https://github.com/gabime/spdlog). Check [spdlog's quick start page](https://github.com/gabime/spdlog/wiki/1.-QuickStart) to learn how to use.
+#### Image & video capture
+You can take screenshot by pressing `Capture`. You can also capture movie by pressing `Start` and `Stop`. Captured media is saved at the result directory.
 #### Graph plot
 islay is empowered by [ImPlot](https://github.com/epezent/implot).
 
+***
 ### Results for experiments
 Result directory for each experiment is automatically generated under `result/` directory (by default) identified by execution date.
 You can modify the location of the result directory by CMake.
@@ -19,12 +23,14 @@ islay
 ```
 All the results should be saved on the result directory.
 
+***
 ### Resource for experiments
 All the resources for experiments are contained under `res` by default. In the case that you want to use external drive for BLOB, you can modify the location of the resource directory by CMake.
 ```CMake
 cmake -DOpenCV_DIR=/Users/mhirano/opencv-4.3.0/build -DRESOURCE_DIRECTORY=/path_to_the_resource_directory ..
 ```
 
+***
 ## Directory structure
 ```
 islay
