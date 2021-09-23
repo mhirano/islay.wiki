@@ -1,3 +1,5 @@
+islay is designed to be cross-platform but it's currently verified with Ubuntu (18.04LTS, 20.04LTS) and Mac (newer than High-Sierra). Check below to learn how to install and be ready to drink;)
+
 ## Ubuntu
 ### 1. Install dependencies
 - `OpenCV` for image processing
@@ -25,8 +27,6 @@ cmake -DOpenCV_DIR=/path_to_your_opencv/
 make
 ```
 (Note islay is hosted on GitHub as a public template reposity. You can generate a repo using this template instead of `git clone`)
-
-Now you are ready to drink;)
 
 ## Mac
 ### 1. Install dependencies
@@ -62,5 +62,3 @@ cd build
 cmake -DOpenCV_DIR=/path_to_your_opencv/
 make
 ```
-
-Now you are ready to drink;)
