@@ -4,6 +4,9 @@
 TODO: write a quick tour step by step.
 ***
 ### Features
+TODO: Write code structure and design pattern.
+***
+### Features
 #### Logging
 islay is empowered by a super powerful yet simple logging library [spdlog](https://github.com/gabime/spdlog). Check [spdlog's quick start page](https://github.com/gabime/spdlog/wiki/1.-QuickStart) to learn how to use.
 #### Image & video capture
