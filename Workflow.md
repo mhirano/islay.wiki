@@ -10,7 +10,7 @@ You can take screenshot by pressing `Capture`. You can also capture movie by pre
 #### Graph plot
 islay is empowered by [ImPlot](https://github.com/epezent/implot). Learn how to use on `src/Application.cpp`.
 #### Image render switch
-OpenCV's image rendering can be either within the window (islay) or as a OpenCV window.
+OpenCV's image can be rendered either within the main window or as a separate OpenCV window. You can switch the rendering mode by the radio buttons (`imgui` or `OpenCV`) on the left top widget.  
 ***
 ### Results for experiments
 Result directory for each experiment is automatically generated under `result/` directory (by default) identified by execution date.
