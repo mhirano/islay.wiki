@@ -1,4 +1,4 @@
-# Ubuntu
+## Ubuntu
 ### 1. Install dependencies
 - `OpenCV` for image processing
 - `Boost` for file system
@@ -28,7 +28,7 @@ make
 
 Now you are ready to drink;)
 
-# Mac
+## Mac
 ### 1. Install dependencies
 *Homebrew* is a package manager for Mac. Visit [https://brew.sh/index_ja](https://brew.sh/index_ja) to install Homebrew.
 - `OpenCV` for image processing  
