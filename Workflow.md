@@ -34,7 +34,7 @@ cmake -DOpenCV_DIR=/Users/mhirano/opencv-4.3.0/build -DRESOURCE_DIRECTORY=/path_
 ```
 
 ***
-## Directory structure
+### Directory structure
 ```
 islay
 ├── 3rdparty                    # 3rdparty libraries that islay depends
