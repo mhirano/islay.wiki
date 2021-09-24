@@ -14,6 +14,7 @@ islay is empowered by [ImPlot](https://github.com/epezent/implot). Learn how to 
 OpenCV's image can be rendered either within the main window or as a separate OpenCV window. You can switch the rendering mode by the radio buttons (`imgui` or `OpenCV`) on the left top widget.  
 ***
 ### Experiments with islay
+#### Config
 #### Results
 For each application launch, a result directory is automatically created under `result/` directory (by default) identified by execution date.
 You can modify the location of the result directory by CMake.
