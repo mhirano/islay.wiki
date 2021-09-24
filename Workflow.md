@@ -1,7 +1,9 @@
-### Features
+### Tricks behind islay
 TODO: Write code structure and design pattern.
 ***
 ### Features
+#### Async command execution
+islay supports async worker execution without GUI freezing. GUI doesn't freeze if a heavy process is running.
 #### Logging
 islay is empowered by a super powerful yet simple logging library [spdlog](https://github.com/gabime/spdlog). Check [spdlog's quick start page](https://github.com/gabime/spdlog/wiki/1.-QuickStart) to learn how to use.
 #### Image & video capture
