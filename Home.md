@@ -6,4 +6,5 @@ https://github.com/mhirano/islay/wiki/Install
 https://github.com/mhirano/islay/wiki/Workflow
 
 ### Future plans
-* Support docker-based remote environment
+* Support docker-based remote environment  
+Prepare a docker image (or Dockerfile) that handles all tedious things for users.
