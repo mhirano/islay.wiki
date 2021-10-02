@@ -26,11 +26,19 @@ Install [Docker Compose](https://docs.docker.com/compose/install/) and make sure
     chmod 755 create_and_start.sh && ./create_and_start.sh
     ```
 ### 2. Setup Xhost
-1. Check Display ID as below. In most environment
+1. Check Display ID as below. In most environment, it is `:0`
     ```Shell
     echo ${DISPLAY}
     ```
-    echo ${DISPLAY}
+1. Allow X server to accept connections from Docker.
+    ```Shell
+    xhost +local:
+    ```
+    This has to be executed when you reboot your PC. To automatically do this at boot on Ubuntu, use the following command.
+    ```Shell
+    echo "xhost +local:" >> ~/.bashrc
+    ```
+    **[TODO] This way is reportedly vulnerable. Fix this.**
 ### 3. Setup CLion
 1. Install CLion
 1. Go to [File]->[Setting]->[Build, Execution, Deployment]->[Toolchains]
@@ -49,11 +57,21 @@ The password is set like `root:password` at `islay/docker-env/Dockerfile`.
         -DOpenCV_DIR=/opt/opencv-4.5.1/build
         ```
     <img src="https://user-images.githubusercontent.com/4266569/135723842-9ddd6347-bb0e-4ec5-9d33-b64b4b0eaf11.png" width="600"><br>
-1. Pass environment variable. Go to [Run]->[Edit Configurations] and set environment variables as follows.
+1. Pass environment variable. Go to [Run]->[Edit Configurations] and set environment variables `DISPLAY` as follows if `$DISPLAY` is `:0`.
     ```CMake
     DISPLAY=:0
     ```
     <img src="https://user-images.githubusercontent.com/4266569/135724560-df5e925e-d4fe-4bd4-ad01-2980c4302913.png" width="600"><br>
+### 4. Run islay
+1. Click [File]->[Reload CMake Project]
+2. Click [Run]->[Run 'islay']
+3. Play with islay! First step is to move widgets and find `Command Sample` and see what happens on click.
+### 5. Configure OpenCV (Optional)
+1. Open `islay/docker-env/opencv_build.sh`
+1. Update installation command
+    - OpenCV version is specified at `OPENCV_VERSION`
+1. Re-execute from Step 1 (Setup build environment on Docker).
+
 
 ## Setup on local environment
 ### On Ubuntu
