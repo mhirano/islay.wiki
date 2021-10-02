@@ -62,6 +62,7 @@ The password is set like `root:password` at `islay/docker-env/Dockerfile`.
     DISPLAY=:0
     ```
     <img src="https://user-images.githubusercontent.com/4266569/135724560-df5e925e-d4fe-4bd4-ad01-2980c4302913.png" width="600"><br>
+1. [TODO] Debugger setting
 ### 4. Run islay
 1. Click [File]->[Reload CMake Project]
 2. Click [Run]->[Run 'islay']
