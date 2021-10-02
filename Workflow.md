@@ -3,9 +3,9 @@ TODO: Write code structure and design pattern.
 ***
 ### Features
 #### Async command execution
-islay supports async worker execution without GUI freezing. GUI doesn't freeze if a heavy process is running.
+islay supports async worker execution. GUI doesn't freeze if a heavy process is running.
 #### Logging
-islay is empowered by a super powerful yet simple logging library [spdlog](https://github.com/gabime/spdlog). Check [spdlog's quick start page](https://github.com/gabime/spdlog/wiki/1.-QuickStart) to learn how to use.
+islay uses a super powerful yet simple logging library [spdlog](https://github.com/gabime/spdlog). Check [spdlog's quick start page](https://github.com/gabime/spdlog/wiki/1.-QuickStart) to learn how to use.
 #### Image & video capture
 Screenshot of the main window can be captured by pressing `Capture` button. You can also capture a movie by pressing `Start` and `Stop`. Captured image/video is saved at the result directory.
 #### Graph plot
