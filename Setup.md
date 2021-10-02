@@ -7,7 +7,7 @@ Install all the dependencies in your local environment.
 1. Setup on Docker  
 Setup environment for islay in Docker and access to the container using SSH.  
 CLion provides a powerful way for [remote build](https://www.jetbrains.com/help/clion/remote-development.html) via SSH.  
-Note it seems almost no overhead for virtualization by Docker on Ubuntu.
+Note it seems almost no overhead for virtualization by Docker on Ubuntu.  
 **This is not fully functional now, e.g results may be saved only on a Docker container.**
 
 ## Setup on Docker with CLion
