@@ -1,5 +1,5 @@
 islay is designed to be cross-platform but it's currently verified with Ubuntu (18.04LTS, 20.04LTS) and Mac (newer than High-Sierra).  
-Check below to learn how to setup and be ready to drink;)
+Check below to learn how to setup and be ready to drink :tumbler_glass: 
 
 There two ways to setup islay
 1. **Setup on local environment**  
