@@ -2,13 +2,13 @@ islay is designed to be cross-platform but it's currently verified with Ubuntu (
 Check below to learn how to setup and be ready to drink;)
 
 There two ways to setup islay
-1. Setup on local environment  
+1. **Setup on local environment**  
 Install all the dependencies in your local environment. 
-1. Setup on Docker  
-Setup environment for islay in Docker and access to the container using SSH.  
+1. **Setup on Docker (experimental)**  
+Setup build environment for islay in Docker and access to the container using SSH.  
 CLion provides a powerful way for [remote build](https://www.jetbrains.com/help/clion/remote-development.html) via SSH.  
 Note it seems almost no overhead for virtualization by Docker on Ubuntu.  
-**This is not fully functional now, e.g results may be saved only on a Docker container.**
+**This is not fully functional for now, e.g results may be saved only on a Docker container, debugging needs further setting.**
 
 ## Setup on local environment
 ### On Ubuntu
@@ -107,7 +107,7 @@ Install [Docker Compose](https://docs.docker.com/compose/install/) and make sure
 ### 3. Setup CLion
 1. Install CLion
 1. Go to [File]->[Setting]->[Build, Execution, Deployment]->[Toolchains]
-1. Connect to the container via SSH. Add `Remote Host` by pressing `+`.
+1. Connect to the container via SSH. Add `Remote Host` by pressing `+`.  
 <img src="https://user-images.githubusercontent.com/4266569/135723863-db05cb16-017f-4642-b259-e910f90b6ffd.png" width="600"><br>
 1. Click the gear icon at `Credentials:` and configure as follows. Note, the password is `password`.  
 You should change the password if you deploy the container accessible from outside.
@@ -134,6 +134,6 @@ The password is set like `root:password` at `islay/docker-env/Dockerfile`.
 3. Play with islay! First step is to move widgets and find `Command Sample` and see what happens on click.
 ### 5. Configure OpenCV (Optional)
 1. Open `islay/docker-env/opencv_build.sh`
-1. Update installation command
+1. Configure installation command
     - OpenCV version is specified at `OPENCV_VERSION`
 1. Re-execute from Step 1 (Setup build environment on Docker).
