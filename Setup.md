@@ -113,6 +113,9 @@ Install [Docker Compose](https://docs.docker.com/compose/install/) and make sure
 You should change the password if you deploy the container accessible from outside.
 The password is set like `root:password` at `islay/docker-env/Dockerfile`.
 <img src="https://user-images.githubusercontent.com/4266569/135723856-be59aff6-fec4-4e5b-ad2f-beb671d8a8c3.png" width="600"><br>
+1. Change deployment setting  
+Change `Root path` to `/work/islay`
+<img src="https://user-images.githubusercontent.com/4266569/135780152-90ebfa0f-5ae7-4f2a-bd1a-ac90dd551f3c.png" width="600"><br>
 1. Setup CMake. 
     1. Add a profile by pressing `+`.
     1. Change `Build type:` to your desired type
