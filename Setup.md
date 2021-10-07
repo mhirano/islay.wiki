@@ -8,7 +8,7 @@ Install all the dependencies in your local environment.
 Setup build environment for islay in Docker and access to the container using SSH.  
 CLion provides a powerful way for [remote build](https://www.jetbrains.com/help/clion/remote-development.html) via SSH.  
 Note it seems almost no overhead for virtualization by Docker on Ubuntu.  
-**This is not fully functional for now, e.g results may be saved only on a Docker container, debugging needs further setting.**
+**This is not fully verified for now.**
 
 ## Setup on local environment
 ### On Ubuntu
@@ -91,10 +91,6 @@ Install [Docker Compose](https://docs.docker.com/compose/install/) and make sure
     chmod 755 create_and_start.sh && ./create_and_start.sh
     ```
 ### 2. Setup Xhost
-1. Check Display ID as below. In most environment, it is `:0`
-    ```Shell
-    echo ${DISPLAY}
-    ```
 1. Allow X server to accept connections from Docker.
     ```Shell
     xhost +local:
@@ -109,9 +105,9 @@ Install [Docker Compose](https://docs.docker.com/compose/install/) and make sure
 1. Go to [File]->[Setting]->[Build, Execution, Deployment]->[Toolchains]
 1. Connect to the container via SSH. Add `Remote Host` by pressing `+`.  
 <img src="https://user-images.githubusercontent.com/4266569/135723863-db05cb16-017f-4642-b259-e910f90b6ffd.png" width="600"><br>
-1. Click the gear icon at `Credentials:` and configure as follows. Note, the password is `password`.  
-You should change the password if you deploy the container accessible from outside.
-The password is set like `root:password` at `islay/docker-env/Dockerfile`.
+1. Click the gear icon at `Credentials:` and configure as follows. Note, the password is `clion`.  
+You should change the password or use SSH key when you deploy the container accessible from outside.  
+The password is set like `clion:clion` (username:password) at `islay/docker-env/Dockerfile`.  
 <img src="https://user-images.githubusercontent.com/4266569/135723856-be59aff6-fec4-4e5b-ad2f-beb671d8a8c3.png" width="600"><br>
 1. Change deployment setting  
 Change `Root path` to `/work/islay`  
@@ -125,12 +121,6 @@ Change `Root path` to `/work/islay`
         -DOpenCV_DIR=/opt/opencv-4.5.1/build
         ```
     <img src="https://user-images.githubusercontent.com/4266569/135723842-9ddd6347-bb0e-4ec5-9d33-b64b4b0eaf11.png" width="600"><br>
-1. Pass environment variable. Go to [Run]->[Edit Configurations] and set environment variables `DISPLAY` as follows if `$DISPLAY` is `:0`.
-    ```CMake
-    DISPLAY=:0
-    ```
-    <img src="https://user-images.githubusercontent.com/4266569/135724560-df5e925e-d4fe-4bd4-ad01-2980c4302913.png" width="600"><br>
-1. [TODO] Debugger setting
 ### 4. Run islay
 1. Click [File]->[Reload CMake Project]
 2. Click [Run]->[Run 'islay']
