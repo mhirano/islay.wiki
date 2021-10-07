@@ -104,14 +104,14 @@ Install [Docker Compose](https://docs.docker.com/compose/install/) and make sure
 1. Install CLion
 1. Go to [File]->[Setting]->[Build, Execution, Deployment]->[Toolchains]
 1. Connect to the container via SSH. Add `Remote Host` by pressing `+`.  
-<img src="https://user-images.githubusercontent.com/4266569/135723863-db05cb16-017f-4642-b259-e910f90b6ffd.png" width="600"><br>
+<img src="https://user-images.githubusercontent.com/4266569/136407337-626ff2f7-5f7c-4ba0-bc6c-4af31de30e13.png" width="600"><br>
 1. Click the gear icon at `Credentials:` and configure as follows. Note, the password is `clion`.  
 You should change the password or use SSH key when you deploy the container accessible from outside.  
 The password is set like `clion:clion` (username:password) at `islay/docker-env/Dockerfile`.  
-<img src="https://user-images.githubusercontent.com/4266569/135723856-be59aff6-fec4-4e5b-ad2f-beb671d8a8c3.png" width="600"><br>
+<img src="https://user-images.githubusercontent.com/4266569/136407520-bebabae4-d5e3-4acf-9f0d-d6c5b4cc6147.png" width="600"><br>
 1. Change deployment setting  
 Change `Root path` to `/work/islay`  
-<img src="https://user-images.githubusercontent.com/4266569/135780152-90ebfa0f-5ae7-4f2a-bd1a-ac90dd551f3c.png" width="600"><br>
+<img src="https://user-images.githubusercontent.com/4266569/136407465-4cb2776b-079b-41a4-9a59-9147a498c948.png" width="600"><br>
 1. Setup CMake. 
     1. Add a profile by pressing `+`.
     1. Change `Build type:` to your desired type
