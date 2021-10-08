@@ -50,9 +50,6 @@ Build OpenCV by yourself or via Homebrew.
 - `Boost` for file system
     ```Shell
     brew install boost
-    brew install glfw
-    brew install glm
-    brew install glew
     ```
 - Dependencies for Dear ImGui  
     - `SDL2` for OpenGL library
