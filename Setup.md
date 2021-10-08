@@ -4,7 +4,7 @@ Check below to learn how to setup and be ready to drink :tumbler_glass:
 There two ways to setup islay
 1. **Setup on local environment**  
 Install all the dependencies in your local environment. 
-1. **Setup on Docker (experimental)**  
+1. **Setup on Docker (only for ubuntu, experimental)**  
 Setup build environment for islay in Docker and access to the container using SSH.  
 CLion provides a powerful way for [remote build](https://www.jetbrains.com/help/clion/remote-development.html) via SSH.  
 Note it seems almost no overhead for virtualization by Docker on Ubuntu.  
