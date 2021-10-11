@@ -90,11 +90,11 @@ Install [Docker Compose](https://docs.docker.com/compose/install/) and make sure
 ### 2. Setup Xhost
 1. Allow X server to accept connections from Docker.
     ```Shell
-    xhost +local:
+    xhost localhost
     ```
     This has to be executed when you reboot your PC. To automatically do this at boot on Ubuntu, use the following command.
     ```Shell
-    echo "xhost +local:" >> ~/.bashrc
+    echo "xhost localhost" >> ~/.bashrc
     ```
     **[TODO] This way is reportedly vulnerable. Fix this.**
 ### 3. Setup CLion
