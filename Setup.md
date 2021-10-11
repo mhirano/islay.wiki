@@ -99,12 +99,12 @@ Install [Docker Compose](https://docs.docker.com/compose/install/) and make sure
     **[TODO] This way is reportedly vulnerable. Fix this.**
 ### 3. Setup CLion
 1. Install CLion
-1. Go to [File]->[Setting]->[Build, Execution, Deployment]->[Toolchains]
-1. Connect to the container via SSH. Add `Remote Host` by pressing `+`.  
-<img src="https://user-images.githubusercontent.com/4266569/136407337-626ff2f7-5f7c-4ba0-bc6c-4af31de30e13.png" width="600"><br>
-1. Click the gear icon at `Credentials:` and configure as follows. Note, the password is `clion`.  
+1. Connect to the container via SSH.  
+Go to [File]->[Setting]->[Build, Execution, Deployment]->[Toolchains].  
+Add `Remote Host` by pressing `+` and click the gear icon at `Credentials:` and configure as follows. Note, the password is `clion`.  
 You should change the password or use SSH key when you deploy the container accessible from outside.  
 The password is set like `clion:clion` (username:password) at `islay/docker-env/Dockerfile`.  
+<img src="https://user-images.githubusercontent.com/4266569/136407337-626ff2f7-5f7c-4ba0-bc6c-4af31de30e13.png" width="600"><br>  
 <img src="https://user-images.githubusercontent.com/4266569/136407520-bebabae4-d5e3-4acf-9f0d-d6c5b4cc6147.png" width="600"><br>
 1. Change deployment setting  
 Go to [Deployment]->[Mapping] and set `Local path` to `/path/to/your/islay` and `Deployment path` to `/work/islay`  
@@ -119,7 +119,7 @@ Go to [Deployment]->[Mapping] and set `Local path` to `/path/to/your/islay` and 
         ```CMake
         -DOpenCV_DIR=/opt/opencv-4.5.1/build
         ```
-    1. Change `Build directory:` to `debug`
+    1. Change `Build directory:` to `debug`  
     <img src="https://user-images.githubusercontent.com/4266569/136804128-09ec1565-c31a-4e43-8319-30d4cd3a6043.png" width="600"><br>
 
 ### 4. Run islay
