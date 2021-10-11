@@ -11,6 +11,7 @@ Note it seems almost no overhead for virtualization by Docker on Ubuntu.
 **This is not fully verified for now.**
 
 ## Setup on local environment
+(Note islay is hosted on GitHub as a public template reposity. You can generate a repo using this template instead of `git clone`)
 ### On Ubuntu
 #### 1. Install dependencies
 - `OpenCV` for image processing
@@ -37,7 +38,6 @@ cd build
 cmake -DOpenCV_DIR=/path_to_your_opencv/
 make
 ```
-(Note islay is hosted on GitHub as a public template reposity. You can generate a repo using this template instead of `git clone`)
 
 ### On Mac
 #### 1. Install dependencies
