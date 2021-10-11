@@ -107,9 +107,11 @@ You should change the password or use SSH key when you deploy the container acce
 The password is set like `clion:clion` (username:password) at `islay/docker-env/Dockerfile`.  
 <img src="https://user-images.githubusercontent.com/4266569/136407520-bebabae4-d5e3-4acf-9f0d-d6c5b4cc6147.png" width="600"><br>
 1. Change deployment setting  
-Change `Root path` to `/work/islay`  
-<img src="https://user-images.githubusercontent.com/4266569/136407465-4cb2776b-079b-41a4-9a59-9147a498c948.png" width="600"><br>
-1. Setup CMake. 
+Go to [Deployment]->[Mapping] and set `Local path` to `/path/to/your/islay` and `Deployment path` to `/work/islay`  
+<img src="https://user-images.githubusercontent.com/4266569/136803331-ea7a2ff7-99a9-4de2-9c1b-38c977cdbf55.png" width="600"><br>
+1. Add `res` and `result` directories to [Excluded Paths]. Note that `cmake-build-debug-remote-host` is automatically added.   
+<img src="https://user-images.githubusercontent.com/4266569/136805553-ffeb3c01-4375-49f3-89fa-a641f0f71681.png" width="600"><br>
+1. Setup CMake.  
     1. Add a profile by pressing `+`.
     1. Change `Build type:` to your desired type
     1. Change `Toolchain:` to `Remote Host`
@@ -117,7 +119,9 @@ Change `Root path` to `/work/islay`
         ```CMake
         -DOpenCV_DIR=/opt/opencv-4.5.1/build
         ```
-    <img src="https://user-images.githubusercontent.com/4266569/135723842-9ddd6347-bb0e-4ec5-9d33-b64b4b0eaf11.png" width="600"><br>
+    1. Change `Build directory:` to `debug`
+    <img src="https://user-images.githubusercontent.com/4266569/136804128-09ec1565-c31a-4e43-8319-30d4cd3a6043.png" width="600"><br>
+
 ### 4. Run islay
 1. Click [File]->[Reload CMake Project]
 2. Click [Run]->[Run 'islay']
