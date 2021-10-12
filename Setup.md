@@ -119,8 +119,6 @@ Go to [Deployment]->[Mapping] and set `Local path` to `/path/to/your/islay` and 
         ```CMake
         -DOpenCV_DIR=/opt/opencv-4.5.1/build
         ```
-    1. Change `Build directory:` to `debug`  
-    <img src="https://user-images.githubusercontent.com/4266569/136804128-09ec1565-c31a-4e43-8319-30d4cd3a6043.png" width="600"><br>
 
 ### 4. Run islay
 1. Click [File]->[Reload CMake Project]
