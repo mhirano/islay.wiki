@@ -109,7 +109,7 @@ The password is set like `clion:clion` (username:password) at `islay/docker-env/
 1. Change deployment setting  
 Go to [Deployment]->[Mapping] and set `Local path` to `/path/to/your/islay` and `Deployment path` to `/work/islay`  
 <img src="https://user-images.githubusercontent.com/4266569/136803331-ea7a2ff7-99a9-4de2-9c1b-38c977cdbf55.png" width="600"><br>
-1. Add `res` and `result` directories to [Excluded Paths]. Note that `cmake-build-debug-remote-host` is automatically added.   
+1. Add `res` and `result` directories to [Excluded Paths]. Note that `cmake-build-debug-remote-host` will be automatically added.   
 <img src="https://user-images.githubusercontent.com/4266569/136805553-ffeb3c01-4375-49f3-89fa-a641f0f71681.png" width="600"><br>
 1. Setup CMake.  
     1. Add a profile by pressing `+`.
