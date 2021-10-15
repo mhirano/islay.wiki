@@ -72,6 +72,14 @@ make
 ```
 
 ## Setup on Docker with CLion
+### 0. Prerequisites
+1. Install docker  
+https://docs.docker.com/engine/install/  
+https://docs.docker.com/engine/install/linux-postinstall/  
+1. Install docker-compose  
+https://docs.docker.com/compose/install/  
+1. (Optional) NVIDIA GPU users need to set up NVIDIA Container Toolkit (a.k.a. nvidia-docker2)  
+https://docs.nvidia.com/datacenter/cloud-native/container-toolkit/install-guide.html#docker  
 ### 1. Setup build environment on Docker 
 1. Install docker-compose
 Install [Docker Compose](https://docs.docker.com/compose/install/) and make sure you successfully run the command below.
@@ -83,6 +91,25 @@ Install [Docker Compose](https://docs.docker.com/compose/install/) and make sure
     cd docker-env
     chmod 755 build.sh && ./build.sh
     ```
+1. [For NVIDIA GPU users] Enable GPU in `docker_env/docker-compose.yml` by removing `#` as below.  
+   ```Shell
+    <--- before --->
+    #deploy:
+    #  resources:
+    #    reservations:
+    #      devices:
+    #      - driver: nvidia
+    #        count: all
+    #        capabilities: [gpu, graphics, compute, utility]                                                                    
+    <--- after --->
+    deploy:
+      resources:
+        reservations:
+          devices:
+          - driver: nvidia
+            count: all
+            capabilities: [gpu, graphics, compute, utility]                                                                    
+   ```  
 1. Run container
     ```Shell
     chmod 755 create_and_start.sh && ./create_and_start.sh
