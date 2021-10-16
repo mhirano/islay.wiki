@@ -78,7 +78,7 @@ https://docs.docker.com/engine/install/
 https://docs.docker.com/engine/install/linux-postinstall/  
 1. Install docker-compose  
 https://docs.docker.com/compose/install/  
-1. (Optional) NVIDIA GPU users need to set up NVIDIA Container Toolkit (a.k.a. nvidia-docker2)  
+1. (Optional) NVIDIA GPU users need to set up NVIDIA Container Toolkit  
 https://docs.nvidia.com/datacenter/cloud-native/container-toolkit/install-guide.html#docker  
 ### 1. Setup build environment on Docker 
 1. Install docker-compose
