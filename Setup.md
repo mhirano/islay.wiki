@@ -10,7 +10,7 @@ CLion provides a powerful way for [remote build](https://www.jetbrains.com/help/
 Note it seems almost no overhead for virtualization by Docker on Ubuntu.  
 **This is not fully verified for now.**
 
-## Setup on local environment
+## 1. Setup on local environment
 (Note islay is hosted on GitHub as a public template reposity. You can generate a repo using this template instead of `git clone`)
 ### On Ubuntu
 #### 1. Install dependencies
@@ -71,7 +71,7 @@ cmake -DOpenCV_DIR=/path_to_your_opencv/
 make
 ```
 
-## Setup on Docker with CLion
+## 2. Setup on Docker with CLion
 ### 0. Prerequisites
 1. Install docker  
 https://docs.docker.com/engine/install/  
@@ -156,3 +156,5 @@ Go to [Deployment]->[Mapping] and set `Local path` to `/path/to/your/islay` and 
 1. Configure installation command
     - OpenCV version is specified at `OPENCV_VERSION`
 1. Re-execute from Step 1 (Setup build environment on Docker).
+### Trouble shoot
+- If you use a NVIDIA GPU for graphic output, make sure to enable GPU settings in `docker-compose.yml` as instructed above.
