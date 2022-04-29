@@ -11,12 +11,12 @@ Screenshot of the main window can be captured by pressing `Capture` button. You 
 islay is empowered by [ImPlot](https://github.com/epezent/implot). Learn how to use on the [readme](https://github.com/epezent/implot#usage) or `src/Application.cpp`.
 #### Image render switch
 OpenCV's image can be rendered either within the main window or as a separate OpenCV window. You can switch the rendering mode by the radio buttons (`imgui` or `OpenCV`) on the left top widget.  
-
+***
 ### Setup
 https://github.com/mhirano/islay/wiki/Setup
-
+***
 ### Workflow
 https://github.com/mhirano/islay/wiki/Workflow
-
+***
 ### TODOs
 * Check if Docker build success on a PC without CUDA environment
