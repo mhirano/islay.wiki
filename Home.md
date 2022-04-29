@@ -14,6 +14,9 @@ islay is empowered by [ImPlot](https://github.com/epezent/implot). Learn how to 
 ### Image render switch
 OpenCV's image can be rendered either within the main window or as a separate OpenCV window. On the left top widget, you can switch the rendering mode by the radio buttons (`imgui` or `OpenCV`).
 
+# Quick start
+https://github.com/mhirano/islay/wiki/Quick-start
+
 # Setup
 https://github.com/mhirano/islay/wiki/Setup
 
