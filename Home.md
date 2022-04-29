@@ -1,4 +1,7 @@
 Welcome to the islay wiki!
+
+### Features
+
 ### Setup
 https://github.com/mhirano/islay/wiki/Setup
 
