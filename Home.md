@@ -25,4 +25,5 @@ https://github.com/mhirano/islay/wiki/Workflow
 
 ***
 ### TODOs
+* Support camera input
 * Check if Docker build success on a PC without CUDA environment
