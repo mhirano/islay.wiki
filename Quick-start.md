@@ -4,6 +4,7 @@
 1. Register the worker to engine (See `Engine.h` and `Engine.cpp`)
 1. Add a button to run the worker (See `Application.cpp`)
 
+<!--
 
 ### Brewing islay
 islayを使ってプログラミングするためには，まずislayの仕組みを理解しておくことが重要です．
@@ -70,3 +71,5 @@ islayを最大限活用したい方は，続けて下に進んでください．
 プラクティカルなプログラムを組む場合，スレッド間でデータのやり取りが必要となります．
 
 #### others
+
+-->
