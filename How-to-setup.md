@@ -71,6 +71,26 @@ cmake -DOpenCV_DIR=/path_to_your_opencv/
 make
 ```
 
+
+### On Windows 64bit (in preparation)
+#### 1. Install dependencies
+- `OpenCV` with extra module for image processing
+- `Boost` for file system
+- Dependencies for Dear ImGui  
+[`vcpkg`](https://vcpkg.io/en/getting-started.html) provides an incredibly easy way to install all the dependencies
+    - `SDL2` for OpenGL library
+    - `GLFW` for OpenGL library
+    - `GLM` for math library for graphics
+    - `GLEW` for OpenGL library
+    ```Shell
+    vcpkg install sdl2:x64-windows
+    vcpkg install glfw3:x64-windows
+    vcpkg install glm:x64-windows
+    vcpkg install glew:x64-windows
+    ```
+
+#### 2. Build
+
 ## 2. Setup on Docker with CLion
 ### 0. Prerequisites
 1. Install docker  
