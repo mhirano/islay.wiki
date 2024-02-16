@@ -28,3 +28,4 @@ https://github.com/mhirano/islay/wiki/Workflow
 * Support camera input
 * Add thread-safe queue
 * Check if Docker build success on a PC without CUDA environment
+* OpenCV with FFMPEG for exporting window recording video viewable on browsers 
